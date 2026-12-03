@@ -1,7 +1,7 @@
 """
 hcoinx-driving: Bus Arrival Predictor
 Trained on 500 records | R² = 0.9171
-Last retrain: 2026-12-02T07:05:35.902685+00:00
+Last retrain: 2026-12-03T07:04:33.122316+00:00
 """
 
 class BusPredictor:
